@@ -159,14 +159,15 @@
     },
     {
       "ay": "2027-06",
-      "baslik": "Budva & Kotor",
-      "slogan": "Adriyatik Kıyısında Yaz Açılışı",
-      "aile": "yakin",
-      "etiket": "Yakın & yaz",
-      "gorsel": "kotor",
-      "alt": "Kotor Körfezi ve surlu eski şehir",
-      "sayfa": "haziran-2027-budva-kotor.html",
-      "hazir": true
+      "baslik": "Dalmaçya: Split, Hvar & Dubrovnik",
+      "slogan": "Adriyatik'te Butik Lüks",
+      "aile": "premium",
+      "etiket": "Premium & VIP · küçük gruplar",
+      "gorsel": "dalmacya",
+      "alt": "Dubrovnik surları ve eski şehir, Adriyatik kıyısı",
+      "sayfa": "haziran-2027-dalmacya-split-hvar-dubrovnik.html",
+      "hazir": true,
+      "ozet": "Diocletian Sarayı'nın içinde konaklama, özel yatla Hvar, lavanta tarlaları ve şarap evleri, finalde Dubrovnik surları; en başarılı küçük ekipler ve yönetim grupları için butik bir ödül yolculuğu."
     },
     {
       "ay": "2027-06",
@@ -280,15 +281,15 @@
     },
     {
       "ay": "2027-11",
-      "baslik": "Mekong Nehri: Saigon'dan Angkor'a",
-      "slogan": "Ho Chi Minh • Phnom Penh • Siem Reap",
-      "aile": "cruise",
-      "etiket": "Nehir cruise · Victoria Mekong veya benzeri",
-      "gorsel": "mekong",
-      "alt": "Mekong nehrinde gün batımında koloniyal tarzda nehir gemisi",
-      "sayfa": "kasim-2027-mekong-saigon-angkor.html",
+      "baslik": "Vietnam & Kamboçya",
+      "slogan": "Saigon • Angkor Wat • Hanoi • Ha Long",
+      "aile": "premium",
+      "etiket": "Premium · Ha Long'da lüks tekne",
+      "gorsel": "ha-long",
+      "alt": "Ha Long Körfezi'nin kireçtaşı adaları arasında lüks tekne",
+      "sayfa": "kasim-2027-vietnam-kambocya.html",
       "hazir": true,
-      "ozet": "Vietnam'dan Kamboçya'ya Mekong nehri boyunca yüzen pazarlar, krallık başkenti Phnom Penh ve Angkor Wat'ta gün doğumu; iki ülkeyi tek gemide birleştiren premium bir ödül yolculuğu."
+      "ozet": "Saigon'un enerjisi, Angkor Wat'ın büyüsü, Hanoi'nin eski şehri ve Ha Long Körfezi'nde lüks teknede bir gece; iki ülkeyi Türkçe rehberle birleştiren premium bir ödül yolculuğu."
     }
   ],
   "ozel": [
